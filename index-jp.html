@@ -331,6 +331,9 @@ footer p {
 }
 </style>
 
+<style>
+.dico-home-section{max-width:1200px;margin:0 auto;padding:60px 24px;box-sizing:border-box}.dico-home-heading{text-align:center;max-width:760px;margin:0 auto 30px}.dico-home-heading>span{font-size:12px;letter-spacing:.2em;color:#796449}.dico-home-heading h2{font-size:clamp(30px,4vw,44px);margin:10px 0}.dico-home-heading p{color:#625e55;line-height:1.7}.dico-home-rooms{display:grid;grid-template-columns:1fr 1fr;gap:22px}.dico-home-room,.dico-tile{position:relative;display:block;overflow:hidden;background:#315746;color:white!important;text-decoration:none!important;isolation:isolate}.dico-home-room img,.dico-tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease;margin:0!important;border-radius:0!important}.dico-home-room{height:420px}.dico-home-room:after,.dico-tile:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 35%,#000b);pointer-events:none}.dico-home-room>div,.dico-tile>span{position:absolute;z-index:1;bottom:0;left:0;padding:24px;color:white}.dico-home-room h3{font-size:clamp(24px,3vw,34px);color:white!important;margin:0 0 8px}.dico-home-room p{color:white!important;margin:0 0 12px}.dico-home-room span{font-size:14px}.dico-home-benefits{border-top:1px solid #ded7cb;border-bottom:1px solid #ded7cb}.dico-home-benefits ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:0}.dico-home-benefits li{line-height:1.5}.dico-home-benefits li:before{content:'✓ ';color:#315746;font-weight:bold}.dico-mosaic{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px}.dico-tile:first-child{grid-row:span 2}.dico-tile>span{font-size:17px;padding:18px}.dico-home-room:hover img,.dico-tile:hover img{transform:scale(1.045)}.dico-home-room:focus-visible,.dico-tile:focus-visible{outline:3px solid #ad7044;outline-offset:3px}@media(max-width:760px){.dico-home-section{padding:40px 18px}.dico-home-rooms{grid-template-columns:1fr;gap:15px}.dico-home-room{height:340px}.dico-home-benefits ul{grid-template-columns:1fr 1fr;gap:16px}.dico-mosaic{grid-template-columns:1fr 1fr;grid-template-rows:280px 170px 170px;gap:8px}.dico-tile:first-child{grid-column:span 2;grid-row:span 1}.dico-tile>span{font-size:14px;padding:12px}}@media(prefers-reduced-motion:reduce){.dico-home-room img,.dico-tile img{transition:none}}
+</style>
 </head>
 
 <body>
@@ -417,55 +420,11 @@ footer p {
 </section>
 
 <!-- ROOMS -->
-<section class="rooms-preview">
-  <div class="container">
-
-    <h2>海のそばで、ゆったり滞在</h2>
-    <p>カップル、ご家族、サーファーにおすすめの静かで快適な宿泊施設。地元スタッフが滞在をサポートします。</p>   
-    <div class="room-grid">
-      <div class="room-card">
-        <img src="40.JPG" alt="Ocean view room at Dico Surf Point in Simeulue" width="750" height="1000" style="width:100%; height:240px; object-fit:cover;">
-        <h3>オーシャンビュールーム</h3>
-      </div>
-
-      <div class="room-card">
-        <img src="44.jpeg" alt="Garden bungalow accommodation at Dico Surf Point" width="800" height="600" style="width:100%; height:240px; object-fit:cover;">
-        <h3>ガーデンバンガロー</h3>
-      </div>
-    </div>
-
-    <a href="rooms-jp.html" class="btn primary">客室を見る</a>
-
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section class="overview">
-  <div class="container">
-    <h2>島の暮らしに触れ、シメルー島でサーフィン。</h2>
-    <p>
-      Robiと家族、Dico Surf Pointチームとともに、地元ならではの温かいおもてなしとシメルー島のさまざまな波を体験してください。
-    </p>
-  </div>
-</section>
-
-<!-- GALLERY -->
-<section class="gallery">
-  <div class="container">
-
-    <h2>Dicoで過ごす島時間</h2>
-    <p>サーフィン、島の自然、Dico Surf Pointでの日々の風景。</p>
-    
-    <div class="gallery-grid">
-      <img src="7.JPG" alt="Surfing and island life in Simeulue" width="800" height="533">
-      <img src="8.JPG" alt="Ocean scenery near Dico Surf Point" width="800" height="533">
-      <img src="9.JPG" alt="Simeulue island life and local scenery" width="800" height="533">
-      <img src="10.JPG" alt="Surf trip experience in Simeulue" width="800" height="533">
-    </div>
-
-  </div>
-</section>
-
+<section class="dico-home-section"><div class="dico-home-heading"><span>YOUR ISLAND RETREAT</span><h2>海のそばで、ゆったり滞在</h2><p>カップル、ご家族、ご友人同士でくつろげる、木の温もりを感じる客室。</p></div><div class="dico-home-rooms">
+<a class="dico-home-room" href="rooms-jp.html#oceanfront"><img src="dico-oceanfront-exterior.webp" alt="海辺の客室の外観とベランダ" loading="lazy"><div><h3>オーシャンフロント・リトリート</h3><p>2〜4名様 · 海辺の客室</p><span>客室を見る →</span></div></a>
+<a class="dico-home-room" href="rooms-jp.html#garden"><img src="dico-garden-exterior.webp" alt="ガーデン客室の外観とベランダ" loading="lazy"><div><h3>ガーデン・ファミリー・リトリート</h3><p>4〜6名様 · ガーデン側の客室</p><span>客室を見る →</span></div></a></div></section>
+<section class="dico-home-section dico-home-benefits"><div class="dico-home-heading"><span>THE DICO EXPERIENCE</span><h2>Dico Surf Pointの魅力</h2></div><ul><li>混雑の少ないサーフポイント</li><li>海辺の宿泊施設</li><li>手作りの地元料理</li><li>ボードラック付きスクーター</li><li>エアコン完備</li><li>専用の温水シャワー</li><li>サーフボード無料貸出</li><li>地元ならではのおもてなし</li></ul></section>
+<section class="dico-home-section"><div class="dico-home-heading"><span>BEYOND THE WAVES</span><h2>Dicoで過ごす島時間</h2><p>ゆったりと流れる島の時間をお楽しみください。</p></div><div class="dico-mosaic"><a class="dico-tile" href="rooms-jp.html#lodge"><img src="dico-surf-point-beachfront-accommodation.webp" alt="海辺でくつろぐ" loading="lazy"><span>海辺でくつろぐ →</span></a><a class="dico-tile" href="activities-jp.html"><img src="dico-surf-point-sunset-surf.webp" alt="夕暮れまでサーフィン" loading="lazy"><span>夕暮れまでサーフィン →</span></a><a class="dico-tile" href="rooms-jp.html#lodge"><img src="dico-surf-point-nasi-goreng.webp" alt="島の味を楽しむ" loading="lazy"><span>島の味を楽しむ →</span></a><a class="dico-tile" href="rooms-jp.html#lodge"><img src="dico-surf-point-ocean-view-balcony.webp" alt="穏やかな島の朝" loading="lazy"><span>穏やかな島の朝 →</span></a><a class="dico-tile" href="activities-jp.html"><img src="dico-surf-point-scooter-surfboard-rack.webp" alt="自由に島を巡る" loading="lazy"><span>自由に島を巡る →</span></a></div></section>
 <!-- VIDEO -->
 <section class="video-section">
   <div class="container">
@@ -503,17 +462,17 @@ footer p {
 
     <div class="faq-item">
       <h3>アクセス方法は？</h3>
-      <p>メダンから国内線でシメルー島へお越しください。シメルー島の空港送迎は宿泊料金に含まれます。</p>
+      <p>メダンから国内線でシメルー島へお越しください。空港送迎については、ご希望の宿泊プランに合わせてお問い合わせください。</p>
     </div>
 
     <div class="faq-item">
   <h3>宿泊料金には何が含まれますか？</h3>
-  <p>朝食・昼食・夕食、飲料水、コーヒー、お茶、スクーターの利用、滞在中お一人様1回のマッサージが含まれます。ダートバイクは追加料金でご利用いただけます。</p>
+  <p>サーフステイプランには1日3食、飲料水、コーヒー・紅茶、2名様につきスクーター1台が含まれます。セルフケータリングプランには食事とスクーターのレンタルは含まれません。ダートバイクは追加料金でご利用いただけます。詳しくは<a href="rooms-jp.html">客室ページ</a>をご覧ください。</p>
 </div>
     
 <div class="faq-item">
-  <h3>サーフボードはレンタルできますか？</h3>
-  <p>はい、サーフボードのレンタルをご利用いただけます。ボードの種類や料金についてはお問い合わせください。</p>
+  <h3>サーフボードは借りられますか？</h3>
+  <p>はい、空きがあれば無料でご利用いただけます。破損した場合の修理費用はお客様のご負担となります。</p>
   
 </div>    
 <div class="faq-item">
