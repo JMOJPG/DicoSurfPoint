@@ -9,121 +9,123 @@
 <link href="https://dicosurfpoint.com/info.html" hreflang="en" rel="alternate"/>
 <link href="https://dicosurfpoint.com/info-jp.html" hreflang="ja" rel="alternate"/>
 <link href="https://dicosurfpoint.com/info-jp.html" rel="canonical"/>
-
-
+<link href="style.css" rel="stylesheet">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f8f6f1;color:#181818;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;line-height:1.75}a{color:inherit}img{max-width:100%;display:block}header{height:88px;background:#fff;display:flex;align-items:center;gap:22px;padding:12px max(22px,calc((100vw - 1160px)/2));position:sticky;top:0;z-index:50;box-shadow:0 2px 14px #00000012}.logo{width:62px;height:62px;object-fit:contain}.lang{margin-left:auto;white-space:nowrap;font-size:14px}.lang a{text-decoration:none}.lang .current{font-weight:800;text-decoration:underline}.nav{display:flex;align-items:center;gap:20px}.nav a{text-decoration:none;font-size:14px;font-weight:600}.nav a:hover,.lang a:hover{color:#bb6c27}.menu-btn{display:none;border:0;background:transparent;padding:10px;cursor:pointer}.menu-btn span{display:block;width:27px;height:3px;background:#222;margin:5px 0;border-radius:2px}.hero{min-height:400px;display:flex;align-items:center;background:linear-gradient(90deg,#000b,#0004),url('24.JPG') center 42%/cover no-repeat;color:white}.hero-inner{width:min(1100px,calc(100% - 44px));margin:auto;padding:75px 0}.eyebrow{font-size:14px;letter-spacing:.14em;font-weight:700}.hero h1{font-size:clamp(32px,4.5vw,56px);line-height:1.3;margin:12px 0 18px}.hero p{font-size:clamp(15px,1.8vw,19px);margin:0;max-width:660px}.section{max-width:1100px;margin:auto;padding:66px 22px}.section h2{font-size:clamp(25px,3vw,34px);line-height:1.4;margin:0 0 22px}.section p{font-size:16px;color:#555;max-width:850px;margin:0 0 16px}.photo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.photo-grid figure{margin:0}.photo-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:13px}.photo-grid figcaption{font-size:14px;color:#555;margin-top:8px}.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.video-frame{aspect-ratio:16/9;background:#222;border-radius:13px;overflow:hidden}.video-frame iframe{display:block;width:100%;height:100%;border:0}.alt-section{background:#eeece5}.cta{background:#183a31;color:#fff;text-align:center;padding:55px 22px}.cta h2{font-size:clamp(24px,3vw,32px);margin:0 0 14px}.cta p{color:#e1eae5;margin:0 auto 25px;max-width:600px}.button{display:inline-block;background:#fff;color:#173b31;text-decoration:none;border-radius:6px;padding:12px 25px;font-weight:750}.footer{background:#111;color:#bbb;text-align:center;padding:25px;font-size:13px}
-@media(max-width:800px){header{height:78px;padding:9px 18px;gap:14px}.logo{width:58px;height:58px}.lang{margin-left:auto}.menu-btn{display:block}.nav{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:15px 24px 22px;box-shadow:0 12px 16px #0002;flex-direction:column;align-items:stretch;gap:0}.nav.open{display:flex}.nav a{padding:10px 0;border-bottom:1px solid #eee}.hero{min-height:360px}.section{padding:46px 20px}.photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.video-grid{grid-template-columns:1fr}}
-@media(max-width:390px){.hero h1{font-size:29px}.hero{min-height:330px}.section h2{font-size:25px}.section p{font-size:15px}.photo-grid{gap:12px}.photo-grid figcaption{font-size:12px}}
-
-/* Larger-screen layout: preserve existing iPhone rules */
-@media (min-width: 801px) {
-  header { height: 96px; padding-left: max(32px, calc((100vw - 1480px)/2)); padding-right: max(32px, calc((100vw - 1480px)/2)); gap: 30px; }
-  .logo { width: 70px; height: 70px; }
-  .lang, .nav a { font-size: 16px; }
-  .nav { gap: 25px; }
-  .hero { min-height: 510px; background-position: center, center 42%; }
-  .hero-inner { width: min(1440px, calc(100% - 64px)); padding: 90px 0; }
-  .hero h1 { font-size: clamp(42px, 4vw, 64px); }
-  .hero p { font-size: 20px; }
-  .section { max-width: 1484px; padding: 80px 32px; }
-  .section h2 { font-size: 36px; }
-  .section p { font-size: 18px; max-width: 1060px; }
-  .photo-grid { gap: 22px; }
-  .photo-grid figcaption { font-size: 16px; }
-  .video-grid { gap: 22px; }
-  .cta { padding: 76px 32px; }
-  .cta h2 { font-size: 36px; }
-  .cta p { font-size: 18px; }
+/* Header matches activities-jp.html; isolated to these two pages. */
+.jp-match-header, .jp-match-header * {box-sizing:border-box}
+.jp-match-header {height:88px!important;background:#fff!important;display:flex!important;align-items:center!important;gap:22px!important;padding:12px max(22px,calc((100vw - 1160px)/2))!important;position:sticky!important;top:0!important;z-index:10000!important;box-shadow:0 2px 14px #00000012!important;width:100%!important;max-width:none!important;margin:0!important;border:0!important}
+.jp-match-header .jp-match-logo {width:62px!important;height:62px!important;object-fit:contain!important;max-width:none!important;display:block!important;margin:0!important}
+.jp-match-header .jp-match-logo-link {display:block!important;flex:none!important;padding:0!important;margin:0!important}
+.jp-match-header .jp-match-lang {margin-left:auto!important;white-space:nowrap!important;font-size:14px!important;font-weight:400!important;line-height:1.75!important;position:static!important;display:block!important;padding:0!important}
+.jp-match-header .jp-match-lang a {text-decoration:none!important;color:inherit!important;font-size:inherit!important;font-weight:400!important}
+.jp-match-header .jp-match-lang .current {font-weight:900!important;text-decoration:underline!important;text-underline-offset:3px!important}
+.jp-match-header .jp-match-nav {display:flex!important;align-items:center!important;gap:20px!important;position:static!important;background:transparent!important;padding:0!important;margin:0!important;width:auto!important;box-shadow:none!important;flex-direction:row!important}
+.jp-match-header .jp-match-nav a {text-decoration:none!important;color:inherit!important;font-size:14px!important;font-weight:600!important;padding:0!important;margin:0!important;border:0!important;white-space:nowrap!important}
+.jp-match-header .jp-match-nav a:hover,.jp-match-header .jp-match-lang a:hover {color:#bb6c27!important}
+.jp-match-header .jp-match-menu {display:none!important;border:0!important;background:transparent!important;padding:10px!important;cursor:pointer!important;margin:0!important;position:static!important;box-shadow:none!important;min-width:0!important;width:auto!important;height:auto!important}
+.jp-match-header .jp-match-menu span {display:block!important;width:27px!important;height:3px!important;background:#222!important;margin:5px 0!important;border-radius:2px!important}
+@media(max-width:800px){
+ .jp-match-header {height:78px!important;padding:9px 18px!important;gap:14px!important}
+ .jp-match-header .jp-match-logo {width:58px!important;height:58px!important}
+ .jp-match-header .jp-match-menu {display:block!important}
+ .jp-match-header .jp-match-nav {display:none!important;position:absolute!important;top:78px!important;left:0!important;right:0!important;background:#fff!important;padding:15px 24px 22px!important;box-shadow:0 12px 16px #0002!important;flex-direction:column!important;align-items:stretch!important;gap:0!important;width:100%!important}
+ .jp-match-header .jp-match-nav.open {display:flex!important}
+ .jp-match-header .jp-match-nav a {padding:10px 0!important;border-bottom:1px solid #eee!important}
+}
+@media(min-width:801px){
+ .jp-match-header {height:96px!important;padding-left:max(32px,calc((100vw - 1480px)/2))!important;padding-right:max(32px,calc((100vw - 1480px)/2))!important;gap:30px!important}
+ .jp-match-header .jp-match-logo {width:70px!important;height:70px!important}
+ .jp-match-header .jp-match-lang,.jp-match-header .jp-match-nav a {font-size:16px!important}
+ .jp-match-header .jp-match-nav {gap:25px!important}
 }
 
-/* Information page content, isolated from other pages */
-.info-page{background:#f8f6f1;padding:0 0 72px}.info-container{width:min(1100px,calc(100% - 44px));margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.info-card,.owner-card{background:white;border:1px solid #e9e8e3;border-radius:15px;padding:28px;min-width:0}.info-card h2,.owner-card h2{font-size:clamp(18px,2vw,23px);line-height:1.5;margin:0 0 16px;font-weight:750}.info-card p,.owner-card p,.info-card li{font-size:15px;line-height:1.85;color:#595959;overflow-wrap:anywhere}.info-card p,.owner-card p{margin:0 0 12px}.info-card p:last-child,.owner-card p:last-child{margin-bottom:0}.info-card ul{margin:0;padding-left:1.4em}.info-owner{display:contents}.owner-card{height:100%}
-@media(max-width:800px){.info-container{grid-template-columns:1fr;gap:14px;width:calc(100% - 36px)}.info-card,.owner-card{padding:22px 20px}.info-card h2,.owner-card h2{font-size:20px;margin-bottom:12px}.info-card p,.owner-card p,.info-card li{font-size:14px;line-height:1.8}}
 
-/* Dico Surf Point unified Information page styling */
-body{background:#f7f4ef;color:#29251f}
-.hero h1,.info-card h2,.owner-card h2,.cta h2{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho", "Noto Serif JP",serif;font-weight:400;letter-spacing:.025em}
-.hero h1{font-weight:400!important;line-height:1.3}
-.info-page{background:#f7f4ef;padding:42px 0 72px}
-.info-card,.owner-card{background:#fff;border:1px solid #e8e1d7;border-radius:15px;box-shadow:0 3px 16px rgba(41,37,31,.035)}
-.info-card h2,.owner-card h2{font-weight:400;color:#29251f}
-.info-card p,.owner-card p,.info-card li{color:#57514a}
-.cta{background:#f7f4ef;color:#29251f;padding:70px 22px 78px}
-.cta h2{font-weight:400}
-.cta p{color:#635d55}
-.button{background:#ad7044;color:#fff;border-radius:6px;font-weight:600;padding:14px 28px}
-.button:hover{background:#945b34}
-.footer{background:#29251f;color:#e0d9cf;padding:29px 20px}
-.footer p{margin:0}
-@media(max-width:800px){.info-page{padding:26px 0 48px}.cta{padding:54px 20px 62px}}
+/* English Information layout: consistent with Japanese page */
+.en-info-hero{min-height:400px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(0,0,0,.65),rgba(0,0,0,.22)),url('dico-activity-calm-coast.webp') center 42%/cover no-repeat;color:#fff}
+.en-info-hero-inner{width:min(1100px,calc(100% - 44px));margin:auto;padding:75px 0}
+.en-info-eyebrow{font-size:14px;letter-spacing:.14em;font-weight:700;color:#fff}
+.en-info-hero h1{font-size:clamp(32px,4.5vw,56px);line-height:1.2;margin:12px 0 18px;color:#fff}
+.en-info-hero p{font-size:clamp(15px,1.8vw,19px);line-height:1.6;margin:0;max-width:680px;color:#fff}
+@media(min-width:801px){.en-info-hero{min-height:510px}.en-info-hero-inner{width:min(1440px,calc(100% - 64px));padding:90px 0}.en-info-hero h1{font-size:clamp(42px,4vw,64px)}.en-info-hero p{font-size:20px}}
+@media(max-width:800px){.en-info-hero{min-height:360px}}
+@media(max-width:390px){.en-info-hero{min-height:330px}.en-info-hero h1{font-size:29px}}
+.info-page{background:#f7f6f2!important;padding:42px 0 65px!important;margin:0!important;max-width:none!important}
+.info-page .info-container{box-sizing:border-box;width:100%!important;max-width:1100px!important;margin:0 auto!important;padding:0 24px!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px!important;align-items:stretch!important}
+.info-page .info-card{box-sizing:border-box;width:100%!important;min-width:0!important;max-width:none!important;margin:0!important;padding:27px 29px!important;background:#fff!important;border:1px solid #e9e8e3!important;border-radius:15px!important;box-shadow:none!important}
+.info-page .info-card h2{font-size:clamp(19px,2vw,25px)!important;line-height:1.35!important;letter-spacing:0!important;margin:0 0 16px!important;color:#1c1c1c!important;overflow-wrap:anywhere}
+.info-page .info-card p,.info-page .info-card li{font-size:15px!important;font-weight:400!important;line-height:1.8!important;color:#595959!important;overflow-wrap:anywhere}
+.info-page .info-card p{margin:0 0 11px!important}
+.info-page .info-card p:last-child{margin-bottom:0!important}
+.info-page .info-card ul{margin:0!important;padding-left:1.4em!important}
+@media(max-width:700px){.info-page{padding:26px 0 45px!important}.info-page .info-container{grid-template-columns:minmax(0,1fr)!important;gap:14px!important;padding:0 18px!important}.info-page .info-card{padding:22px 20px!important;border-radius:14px!important}.info-page .info-card h2{font-size:20px!important;margin-bottom:12px!important}.info-page .info-card p,.info-page .info-card li{font-size:14px!important;line-height:1.8!important}}
+
+
+/* DICO SURF POINT — ENGLISH INFO DESIGN MATCH */
+body {background:#f7f4ef!important;color:#292820;font-family:Arial,Helvetica,sans-serif!important;}
+.en-info-hero h1 {font-family:Georgia,"Times New Roman",serif!important;font-weight:400!important;letter-spacing:.035em!important;line-height:1.25!important;color:#fff!important;}
+.en-info-hero .en-info-eyebrow,.en-info-hero p {color:#fff!important;}
+.info-page {background:#f7f4ef!important;}
+.info-page .info-card {background:#fff!important;border-color:#ece7df!important;}
+.info-page .info-card h2,.faq h2,.faq h3,.owner h2,.cta h2 {font-family:Georgia,"Times New Roman",serif!important;font-weight:400!important;letter-spacing:.02em;color:#292820!important;}
+.faq,.owner {background:#f7f4ef!important;color:#292820!important;}
+.faq .container,.owner .container {max-width:1100px;margin:0 auto;padding:48px 24px;box-sizing:border-box;}
+.faq-item,.owner-card {background:#fff!important;border-radius:14px;padding:24px 28px;margin:0 0 16px;box-shadow:none!important;color:#292820!important;}
+.faq-item p,.owner-card p {color:#595959!important;line-height:1.8;}
+.cta {background:#eee8df!important;color:#292820!important;text-align:center!important;padding:75px 20px!important;max-width:none!important;margin:0!important;}
+.cta h2 {font-size:clamp(29px,4vw,43px)!important;margin:0 0 20px!important;}
+.cta .btn,.cta .btn.primary {display:inline-block!important;background:#ad7044!important;color:#fff!important;padding:13px 28px!important;border-radius:3px!important;text-decoration:none!important;font-family:Arial,Helvetica,sans-serif!important;font-size:14px!important;font-weight:700!important;border:0!important;}
+.cta .btn:hover {background:#885332!important;}
+footer {background:#29251f!important;color:#eee8df!important;text-align:center!important;padding:25px 20px!important;}
+footer p {color:#eee8df!important;font-family:Arial,Helvetica,sans-serif!important;font-size:13px!important;margin:0!important;}
+@media(max-width:700px){.faq .container,.owner .container{padding:30px 18px}.faq-item,.owner-card{padding:22px 20px}.cta{padding:55px 20px!important}}
 </style>
-</head>
+<style>
+html{scroll-behavior:smooth} .travel-wrap{max-width:1200px;margin:auto;padding:48px 24px;box-sizing:border-box}.travel-wrap *{box-sizing:border-box}.travel-wrap h2,.travel-wrap h3{font-family:Georgia,serif!important;font-weight:400!important;color:#292820}.travel-wrap h2{font-size:clamp(28px,4vw,42px);margin:0 0 18px}.travel-wrap h3{font-size:24px;margin:0 0 12px}.travel-wrap p,.travel-wrap li{font-size:16px;line-height:1.75;color:#595959}.travel-wrap p{margin:0 0 14px}.travel-nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:20px;background:#eee8df}.travel-nav a{padding:10px 15px;border:1px solid #c9c2b6;text-decoration:none;color:#315746;border-radius:4px;font-weight:bold;font-size:14px}.travel-wrap section{scroll-margin-top:115px;padding:38px 0;border-bottom:1px solid #ded7cb}.travel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.travel-card{background:white;padding:26px;border-radius:12px;min-width:0}.travel-card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin-bottom:18px}.travel-kicker{font-size:12px;letter-spacing:.18em;color:#796449;font-weight:bold}.travel-route{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}.travel-route div{background:#315746;color:white;padding:20px;border-radius:8px}.travel-route strong{display:block;font-size:19px;margin:6px 0}.travel-route small{color:#e6eee7}.travel-wrap details{background:white;border-radius:8px;margin:10px 0;padding:18px 22px}.travel-wrap summary{cursor:pointer;font-weight:bold;color:#315746}.travel-wrap details p{margin:12px 0 0}.travel-wrap a{color:#315746}.travel-note{background:#eee8df;padding:18px 22px;border-left:3px solid #315746;margin:18px 0}.travel-wrap ul{padding-left:20px}.travel-wrap section:last-child{border:0}@media(max-width:700px){.travel-wrap{padding:20px 18px}.travel-grid,.travel-route{grid-template-columns:1fr}.travel-card{padding:20px}.travel-wrap section{padding:28px 0;scroll-margin-top:90px}.travel-nav{justify-content:flex-start;padding:14px}.travel-nav a{font-size:13px;padding:8px 10px}}
+</style></link><style>body{font-family:Arial,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif!important}.en-info-hero h1,.travel-wrap h2,.travel-wrap h3,.cta h2{font-family:Georgia,"Yu Mincho","Hiragino Mincho ProN",serif!important}</style></head>
 <body>
 <!-- HEADER -->
-<header>
-<a aria-label="ホーム" href="index-jp.html"><img alt="Dico Surf Point" class="logo" src="DSL.png.png"/></a>
-<div class="lang"><a href="info.html" lang="en">EN</a>  |  <a class="current" href="info-jp.html" lang="ja">JP</a></div>
-<button aria-controls="jp-navigation" aria-expanded="false" aria-label="メニューを開く" class="menu-btn" type="button"><span></span><span></span><span></span></button>
-<nav aria-label="メインメニュー" class="nav" id="jp-navigation">
-<a href="index-jp.html">ホーム</a><a href="rooms-jp.html">客室</a><a href="activities-jp.html">アクティビティ</a><a href="offers-jp.html">特別プラン</a><a aria-current="page" href="info-jp.html">ご案内</a><a href="contact-jp.html">ご予約</a>
+<header class="jp-match-header">
+<a aria-label="ホーム" class="jp-match-logo-link" href="index-jp.html"><img alt="Dico Surf Point" class="jp-match-logo" src="DSL.png.png"/></a>
+<div class="jp-match-lang"><a href="info.html" lang="en">EN</a> | <a aria-current="page" class="current" href="info-jp.html" lang="ja">JP</a></div>
+<button aria-controls="jp-match-navigation" aria-expanded="false" aria-label="メニューを開く" class="jp-match-menu" type="button"><span></span><span></span><span></span></button>
+<nav aria-label="メインメニュー" class="jp-match-nav" id="jp-match-navigation">
+<a href="index-jp.html">ホーム</a>
+<a href="rooms-jp.html">客室</a>
+<a href="activities-jp.html">アクティビティ</a>
+<a href="offers-jp.html">特別プラン</a>
+<a aria-current="page" href="info-jp.html">ご案内</a>
+<a href="contact-jp.html">ご予約</a>
 </nav>
 </header>
-<!-- INFO PAGE -->
-<section class="hero"><div class="hero-inner"><div class="eyebrow">DICO SURF POINT · SIMEULUE</div><h1>旅行情報</h1><p>シメルー島を訪れる前に知っておきたいことすべて。</p></div></section><section class="info-page">
-
-<div class="info-container">
-<div class="info-card">
-<h2>✈️ アクセス方法</h2>
-<p>
-<strong>メダン（クアラナム国際空港）</strong>までフライト後、国内線で
-          <strong>シナバン空港（シムルエ）</strong>へ。フライトは限られたスケジュールで運航され、天候により影響を受ける場合があります。
-        </p>
-<p>当ロッジでは空港送迎の手配も可能です。</p>
-</div>
-<div class="info-card">
-<h2>🍺 アルコールと現地文化</h2>
-<p>シメルー島は保守的なイスラムの島です。アルコールの入手は限られており、輸入制限のため価格が高めです。</p>
-<p>町や公共の場では現地の習慣を尊重し、服装や行動に注意してください。</p>
-</div>
-<div class="info-card">
-<h2>💰 お金と支払い</h2>
-<p>ATMは限られ、時に使えないこともあります。メダンから十分な現金を持参することを強くおすすめします。</p>
-<p>多くの店舗やサービスではカードや電子決済は使えません。</p>
-</div>
-<div class="info-card">
-<h2>📶 インターネットと通信</h2>
-<p>島の一部では携帯電波が不安定な場合があります。メッセージ送信は可能ですが、高速インターネットは保証されません。</p>
-<p>TelkomselのSIMカードが最もカバー範囲が広いです。</p>
-</div>
-<div class="info-card">
-<h2>🎒 持ち物リスト</h2>
-<ul>
-<li>リーフブーツ</li>
-<li>高SPFの日焼け止め</li>
-<li>虫除け</li>
-<li>旅行保険</li>
-<li>現金</li>
-<li>モバイルバッテリー</li>
-<li>軽量レインジャケット</li>
-<li>常備薬</li>
-</ul>
-</div>
-<div class="info-owner">
-<div class="owner-card">
-<h2>🌊 オーナーについて</h2>
-<p>日本から2013年にオーストラリアに移住したオーナー、ナオト・モギは世界的に有名なベルズビーチに家族と住み、20年以上サーフボードのシェイプを続けています。</p>
-</div>
-</div>
+<!-- HERO -->
+<section aria-labelledby="info-hero-title" class="en-info-hero">
+<div class="en-info-hero-inner">
+<div class="en-info-eyebrow">DICO SURF POINT · SIMEULUE</div>
+<h1 id="info-hero-title">ご旅行の前に</h1>
+<p>シメルー島へのアクセスからサーフィン、島での滞在まで、旅の準備に役立つ情報をご紹介します。</p>
 </div>
 </section>
+<nav aria-label="旅行情報の目次" class="travel-nav"><a href="#getting-here">アクセス</a><a href="#surf">波・サーフボード</a><a href="#transport">島内の移動</a><a href="#stay">ご滞在</a><a href="#essentials">旅の準備</a><a href="#faq">よくある質問</a></nav>
+<main class="travel-wrap">
+<section id="getting-here"><span class="travel-kicker">01 · アクセス</span><h2>シメルー島へのアクセス</h2><p>北スマトラのメダンを経由してシメルー島へ。乗り継ぎについてご不明な点があれば、航空券の予約前にお問い合わせください。</p><div class="travel-route"><div>STEP 01<strong>メダン</strong><small>クアラナム国際空港</small></div><div>STEP 02<strong>シナバン</strong><small>シメルー島への国内線</small></div><div>STEP 03<strong>Dico Surf Point</strong><small>空港送迎をご相談ください</small></div></div><div class="travel-grid"><article class="travel-card"><img alt="シメルー島の海岸線" decoding="async" loading="lazy" src="dico-activity-aerial-coast.webp"/><h3>フライトと空港送迎</h3><p>国内線の運航スケジュールや手荷物規定は変更される場合があります。乗り継ぎには余裕を持ち、出発前にご確認ください。空港送迎の手配も可能です。ご利用の宿泊プランに含まれるかお問い合わせください。</p></article><article class="travel-card"><img alt="ボードを持って歩くサーファー" decoding="async" loading="lazy" src="dico-activity-surfers-walking.webp"/><h3>サーフボードの輸送</h3><p>航空輸送は航空会社のサイズ制限、料金、受託条件によります。メダンから船便での輸送も手配可能で、通常2日程度、またはそれ以上かかる場合があります。ボードバッグのサイズと本数を事前にお知らせください。</p></article></div></section>
+<section id="surf"><span class="travel-kicker">02 · サーフィン</span><h2>サーフコンディションと用具</h2><div class="travel-grid"><article class="travel-card"><img alt="シメルー島でのサーフィン" loading="lazy" src="dico-home-surf.webp"/><h3>おすすめの時期</h3><p>一年を通してサーフィンを楽しめます。3〜10月は比較的大きなうねりが入り、11〜2月は比較的小さな波や人の少ないコンディションに恵まれることもあります。</p><p>当日の波とレベルに合ったポイントをご案内できます。<a href="activities-jp.html">サーフィン・アクティビティ情報</a>もご覧ください。</p></article><article class="travel-card"><img alt="シメルー島のきれいな波" loading="lazy" src="dico-activity-clean-wave.webp"/><h3>サーフボードと現地サポート</h3><p>6’5前後のファンボードや5’11前後のパフォーマンスボードなど、数に限りがありますが無料でご利用いただけます。破損時の修理費はお客様負担となります。</p><p>初心者にはマネージャーがポイント選びや初歩的なサポートを行います。撮影サービスは1回Rp 300,000で手配可能です。事前にご確認ください。</p></article></div><div class="travel-note">リーフが浅い場所もあり、海の状況は急変します。自分のレベルに合った波を選び、入水前に現地のアドバイスを受けてください。</div></section>
+<section id="transport"><span class="travel-kicker">03 · 島内交通</span><h2>島内の移動手段</h2><div class="travel-grid"><article class="travel-card"><img alt="ボードラック付きスクーター" decoding="async" loading="lazy" src="dico-surf-point-scooter-surfboard-rack.webp"/><h3>スクーター</h3><p>サーフステイプランには2名につきボードラック付きスクーター1台が含まれます。追加は有料です。燃料費や破損費用はお客様負担となります。</p><p>適切な免許と保険を用意し、ヘルメットを着用してください。</p></article><article class="travel-card"><img alt="シメルー島の道路" decoding="async" loading="lazy" src="dico-activity-island-road.webp"/><h3>車での移動</h3><p>空港送迎や車での移動は現地スタッフにご相談ください。小さなお子様連れや大きなボードバッグがある場合は、事前に料金と手配の可否をご確認ください。</p></article></div></section>
+<section id="stay"><span class="travel-kicker">04 · ロッジでの滞在</span><h2>快適な島での滞在</h2><div class="travel-grid"><article class="travel-card"><img alt="手作りのインドネシア料理" loading="lazy" src="dico-surf-point-nasi-goreng.webp"/><h3>食事と宿泊</h3><p>サーフステイプランには地元のインドネシア料理が含まれます。食事制限は事前にご相談ください。セルフケータリングプランもご相談いただけます。</p><p><a href="rooms-jp.html">客室と宿泊プラン</a>をご覧ください。</p></article><article class="travel-card"><img alt="海辺のDico Surf Point" loading="lazy" src="dico-surf-point-beachfront-accommodation.webp"/><h3>通信と島での暮らし</h3><p>インターネットは利用できますが、本土より遅い場合や不安定な場合があります。Telkomselは比較的広い通信範囲を持ちます。停電もあるため、モバイルバッテリーが便利です。</p><p>家族経営のサーフロッジとして、現地スタッフが皆様の島での滞在をサポートします。</p></article></div></section>
+<section id="essentials"><span class="travel-kicker">05 · 旅の準備</span><h2>旅行前に知っておきたいこと</h2><div class="travel-grid"><article class="travel-card"><img alt="島の村の暮らし" decoding="async" loading="lazy" src="dico-activity-village-life.webp"/><h3>現金と現地の習慣</h3><p>小さな店舗や現地での支払いにはインドネシアルピアをご用意ください。ATMはありますが、十分な現金の持参をおすすめします。</p><p>シメルー島はアチェ州に属します。村や公共の場では肩や膝を覆うなど、控えめな服装を心がけてください。ビーチや宗教施設での服装は現地スタッフにご相談ください。</p><p>シメルー島は保守的なイスラムの島です。アルコールの入手は限られており、輸入制限のため価格が高めです。</p></article><article class="travel-card"><img alt="シメルー島の地元の食材" decoding="async" loading="lazy" src="dico-activity-local-produce.webp"/><h3>持ち物</h3><ul><li>サーフボード、リーフブーツ、予備のサーフ用品</li><li>日焼け止め、虫除け、軽く露出の少ない服</li><li>インドネシアルピア、モバイルバッテリー</li><li>常備薬、基本的な救急用品</li><li>サーフィンや予定している活動を補償する旅行保険</li></ul><p>出発前にインドネシアの最新の入国条件や健康に関する情報をご確認ください。</p></article></div></section>
+<section id="faq"><span class="travel-kicker">06 · FAQ</span><h2>よくある質問</h2><details><summary>初心者でも楽しめますか？</summary><p>コンディションによって楽しめます。現地スタッフが適した波をご案内します。リーフやうねりの状況は日によって異なります。</p></details><details><summary>サーフボードは持参した方がいいですか？</summary><p>使い慣れたボードの持参をおすすめします。数に限りがありますが無料のボードもあります。破損時の修理費はお客様負担です。</p></details><details><summary>サーフボードの輸送は手配できますか？</summary><p>はい。日程とボードバッグのサイズをお知らせください。航空便や船便についてご相談いただけます。</p></details><details><summary>食事は含まれますか？</summary><p>サーフステイプランには食事が含まれますが、セルフケータリングプランには含まれません。食事制限は事前にお知らせください。</p></details><details><summary>家族連れでも滞在できますか？</summary><p>はい。ロッジ近くに小さなラグーンがありますが、お子様には大人の付き添いが必要です。海の状況にもご注意ください。</p></details><details><summary>スクーターは必要ですか？</summary><p>多くのポイントへはスクーターが便利です。サーフステイプランには2名につき1台が含まれます。他の移動手段もご相談ください。</p></details><details><summary>空港送迎は手配できますか？</summary><p>はい。事前にフライト情報をお知らせいただき、送迎の手配と料金をご確認ください。</p></details><details><summary>メインシーズン以外でも楽しめますか？</summary><p>はい。一年を通して波がありますが、うねり、風、天候は変化します。</p></details></section><section id="owner"><h2>オーナーについて</h2><article class="travel-card"><p>日本から2013年にオーストラリアに移住したオーナー、ナオト・モギは世界的に有名なベルズビーチに家族と住み、20年以上サーフボードのシェイプを続けています。</p></article></section></main>
 <!-- CTA -->
-<section class="cta"><h2>ご予約・お問い合わせはこちら</h2><p>ご滞在については、お気軽にお問い合わせください。</p><a class="button" href="contact-jp.html">お問い合わせする</a></section>
+<section class="cta">
+<h2>シメルー島への旅を計画しよう</h2>
+<a class="btn primary" href="contact-jp.html">お問い合わせ</a>
+</section>
 <!-- FOOTER -->
-<footer class="footer">
+<footer>
 <p>© 2026 Dico Surf Point • シメルー島, インドネシア</p>
 </footer>
-<!-- SCRIPT -->
-
-<script>const button=document.querySelector('.menu-btn');const menu=document.querySelector('.nav');button.addEventListener('click',()=>{const opened=menu.classList.toggle('open');button.setAttribute('aria-expanded',String(opened));});</script></body>
+<script>
+const toggle=document.querySelector('.jp-match-menu');
+const nav=document.querySelector('.jp-match-nav');
+toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
+</script>
+</body>
 </html>
