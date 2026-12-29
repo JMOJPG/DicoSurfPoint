@@ -1,0 +1,53 @@
+/* Dico Surf Point — guide pages and homepage guide cards. All rules scoped. */
+.dsg-home{max-width:1200px;margin:0 auto;padding:52px 24px}
+.dsg-home-heading{margin-bottom:24px;text-align:center}
+.dsg-home-heading h2{font-size:clamp(24px,4vw,36px);margin:0 0 10px}
+.dsg-home-heading p{margin:0 0 12px}
+.dsg-home-heading a,.dsg-article a,.dsg-breadcrumb a,.dsg-secondary{color:#87501e;text-underline-offset:3px;font-weight:600}
+.dsg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px}
+.dsg-card{display:flex;flex-direction:column;border-radius:12px;overflow:hidden;background:#fff;color:#292820;text-decoration:none;box-shadow:0 5px 18px #211a1410;border:1px solid #e8e1d7;transition:transform .18s ease,box-shadow .18s ease}
+.dsg-card:hover,.dsg-card:focus-visible{transform:translateY(-3px);box-shadow:0 8px 23px #211a1420}
+.dsg-card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.dsg-card div{padding:20px;display:flex;flex-direction:column;flex:1}
+.dsg-card h3{margin:0 0 9px;font-size:20px;line-height:1.45}
+.dsg-card p{margin:0 0 15px;color:#625c54;font-size:15px;line-height:1.65}
+.dsg-card span{margin-top:auto;color:#87501e;font-size:15px;font-weight:700}
+.dsg-header{height:88px;position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:12px max(22px,calc((100vw - 1160px)/2));gap:22px;background:#fff;color:#292820;z-index:10000;box-shadow:0 2px 14px #00000012;backdrop-filter:none}
+.dsg-logo{display:block;flex:none}
+.dsg-logo img{display:block;width:62px;height:62px;object-fit:contain}
+.dsg-lang{margin-left:auto;white-space:nowrap;font-size:14px;color:#292820}
+.dsg-header a{color:inherit;text-decoration:none}
+.dsg-header a[aria-current="page"]{text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.dsg-nav{display:flex;align-items:center;gap:19px}
+.dsg-nav a{font-size:14px;white-space:nowrap;font-weight:600}
+.dsg-nav a:hover,.dsg-lang a:hover{color:#87501e}
+.dsg-menu{display:none;background:transparent;border:0;padding:10px;cursor:pointer}
+.dsg-menu span{display:block;width:27px;height:3px;background:#292820;margin:5px 0}
+.dsg-main{max-width:1160px;margin:0 auto;padding:20px 24px 50px}
+.dsg-breadcrumb{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;color:#625c54;margin:0 0 18px}
+.dsg-hero{position:relative;display:grid;min-height:390px;border-radius:13px;overflow:hidden;isolation:isolate;background:#294941}
+.dsg-hero img,.dsg-hero::after{position:absolute;width:100%;height:100%;inset:0;object-fit:cover}
+.dsg-hero::after{content:"";background:linear-gradient(90deg,rgba(15,24,26,.87),rgba(15,24,26,.46) 66%,rgba(15,24,26,.14));z-index:0}
+.dsg-hero-copy{z-index:1;align-self:end;padding:clamp(24px,6vw,70px);color:#fff;max-width:870px}
+.dsg-hero-copy p{color:#fff;font-size:clamp(16px,2vw,20px);margin:0}
+.dsg-hero-copy p:first-child{font-size:12px;letter-spacing:1.5px;font-weight:700;margin-bottom:12px}
+.dsg-hero h1{font-size:clamp(30px,5vw,53px);line-height:1.2;margin:0 0 14px;color:#fff}
+.dsg-intro{max-width:760px;margin:34px auto 28px;color:#292820;font-size:18px;line-height:1.85}
+.dsg-intro p{color:#292820;font-size:inherit}
+.dsg-article{max-width:760px;margin:0 auto}
+.dsg-article section{padding:24px 0;border-bottom:1px solid #e0d9ce}
+.dsg-article h2,.dsg-related h2{font-size:clamp(23px,3vw,30px);line-height:1.4;margin:0 0 12px}
+.dsg-article p{line-height:1.85;font-size:17px;color:#49463f;margin:0}
+.dsg-related{margin:48px 0 0}
+.dsg-cta{margin:48px 0 0;text-align:center;background:#efe6d8;border-radius:13px;padding:35px 25px}
+.dsg-cta h2{font-size:clamp(23px,4vw,32px);margin:0 0 10px}
+.dsg-cta p{color:#49463f;margin:0 auto 20px;max-width:680px}
+.dsg-cta div{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px}
+.dsg-button{display:inline-block;background:#8b4d1c;color:#fff;text-decoration:none;font-weight:700;padding:13px 20px;border-radius:7px}
+.dsg-button:hover{background:#6c3a15}
+.dsg-footer{padding:30px 20px;background:#292820;text-align:center;color:#fff}
+.dsg-footer a,.dsg-footer p{color:#fff}
+.dsg-footer p{font-size:14px;margin:8px 0 0}
+@media(max-width:900px){.dsg-header{height:78px;padding:9px 18px;gap:14px}.dsg-logo img{width:58px;height:58px}.dsg-menu{display:block}.dsg-nav{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:14px 24px 20px;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 8px 15px #0002}.dsg-nav.dsg-open{display:flex}.dsg-nav a{padding:10px 0;border-bottom:1px solid #eee}}
+@media(max-width:600px){.dsg-home{padding:36px 18px}.dsg-main{padding:16px 18px 35px}.dsg-hero{min-height:340px}.dsg-hero::after{background:linear-gradient(0deg,rgba(15,24,26,.87),rgba(15,24,26,.40))}.dsg-hero-copy{padding:25px}.dsg-grid{gap:16px}.dsg-intro{margin:26px auto 20px;font-size:17px}.dsg-article p{font-size:16px}.dsg-article section{padding:20px 0}.dsg-related,.dsg-cta{margin-top:32px}.dsg-cta div{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.dsg-card{transition:none}.dsg-card:hover,.dsg-card:focus-visible{transform:none}}
