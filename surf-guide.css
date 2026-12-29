@@ -38,6 +38,7 @@
 .dsg-article section{padding:24px 0;border-bottom:1px solid #e0d9ce}
 .dsg-article h2,.dsg-related h2{font-size:clamp(23px,3vw,30px);line-height:1.4;margin:0 0 12px}
 .dsg-article p{line-height:1.85;font-size:17px;color:#49463f;margin:0}
+.dsg-article > .dsg-intro{margin:34px 0 28px;font-size:18px;color:#292820}
 .dsg-related{margin:48px 0 0}
 .dsg-cta{margin:48px 0 0;text-align:center;background:#efe6d8;border-radius:13px;padding:35px 25px}
 .dsg-cta h2{font-size:clamp(23px,4vw,32px);margin:0 0 10px}
@@ -49,5 +50,5 @@
 .dsg-footer a,.dsg-footer p{color:#fff}
 .dsg-footer p{font-size:14px;margin:8px 0 0}
 @media(max-width:900px){.dsg-header{height:78px;padding:9px 18px;gap:14px}.dsg-logo img{width:58px;height:58px}.dsg-menu{display:block}.dsg-nav{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:14px 24px 20px;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 8px 15px #0002}.dsg-nav.dsg-open{display:flex}.dsg-nav a{padding:10px 0;border-bottom:1px solid #eee}}
-@media(max-width:600px){.dsg-home{padding:36px 18px}.dsg-main{padding:16px 18px 35px}.dsg-hero{min-height:340px}.dsg-hero::after{background:linear-gradient(0deg,rgba(15,24,26,.87),rgba(15,24,26,.40))}.dsg-hero-copy{padding:25px}.dsg-grid{gap:16px}.dsg-intro{margin:26px auto 20px;font-size:17px}.dsg-article p{font-size:16px}.dsg-article section{padding:20px 0}.dsg-related,.dsg-cta{margin-top:32px}.dsg-cta div{flex-direction:column}}
+@media(max-width:600px){.dsg-home{padding:36px 18px}.dsg-main{padding:16px 18px 35px}.dsg-hero{min-height:340px}.dsg-hero::after{background:linear-gradient(0deg,rgba(15,24,26,.87),rgba(15,24,26,.40))}.dsg-hero-copy{padding:25px}.dsg-grid{gap:16px}.dsg-intro{margin:26px auto 20px;font-size:17px}.dsg-article p{font-size:16px}.dsg-article > .dsg-intro{margin:26px 0 20px;font-size:17px}.dsg-article section{padding:20px 0}.dsg-related,.dsg-cta{margin-top:32px}.dsg-cta div{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){.dsg-card{transition:none}.dsg-card:hover,.dsg-card:focus-visible{transform:none}}
