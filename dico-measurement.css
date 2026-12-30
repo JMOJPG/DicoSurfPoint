@@ -1,0 +1,31 @@
+/* Keep the consent controls readable on both language versions and mobile. */
+#dico-measurement-panel[hidden] { display: none !important; }
+#dico-measurement-panel {
+  box-sizing: border-box; position: fixed; z-index: 20000;
+  bottom: max(12px, env(safe-area-inset-bottom)); left: 50%;
+  transform: translateX(-50%); width: min(680px, calc(100% - 24px));
+  max-height: calc(100dvh - 24px); overflow: auto; padding: 18px 20px;
+  border: 1px solid #dedbd4; border-radius: 12px;
+  background: #fff; color: #29251f; box-shadow: 0 6px 30px #0003;
+  font: 15px/1.5 system-ui, -apple-system, sans-serif; text-align: left;
+}
+#dico-measurement-panel h2 { margin: 0 0 6px; font: 700 18px/1.3 system-ui, sans-serif; color: #243d34; }
+#dico-measurement-panel p { margin: 0 0 6px; color: inherit; font: inherit; }
+#dico-measurement-panel a { color: #315b47; text-decoration: underline; font-size: 13px; }
+#dico-measurement-panel .dico-measurement-options,
+#dico-measurement-panel .dico-measurement-actions { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; }
+#dico-measurement-panel label { display: flex; gap: 6px; align-items: center; font: inherit; color: inherit; }
+#dico-measurement-panel input[type="checkbox"] { width: 18px; height: 18px; accent-color: #315b47; margin: 0; }
+#dico-measurement-panel button {
+  box-sizing: border-box; cursor: pointer; min-height: 42px; flex: 1 1 auto;
+  color: #243d34; background: #fff; border: 1px solid #315b47;
+  border-radius: 6px; padding: 9px 12px; font: 600 14px/1.3 system-ui, sans-serif;
+}
+#dico-measurement-panel button:focus-visible, .dico-measurement-settings:focus-visible { outline: 3px solid #cf873c; outline-offset: 3px; }
+.dico-measurement-settings-row { margin: 8px auto; text-align: center; }
+button.dico-measurement-settings { cursor: pointer; color: inherit; background: transparent; border: 0; font: inherit; text-decoration: underline; padding: 5px; }
+@media (max-width: 480px) {
+  #dico-measurement-panel { padding: 14px; font-size: 13px; }
+  #dico-measurement-panel .dico-measurement-actions { gap: 6px; }
+  #dico-measurement-panel button { padding: 8px 5px; font-size: 12px; }
+}
